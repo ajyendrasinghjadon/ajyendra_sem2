@@ -1,0 +1,19 @@
+.box { 
+  width: 1200px;
+  margin: 15px auto;
+  text-align: center;
+  padding: 20px;
+  background-color: aliceblue;
+}
+
+form input {
+  width: 70%;
+  padding: 10px;
+  margin-right: 10px;
+}
+
+form button {
+  padding: 10px 20px;
+}
+
+
