@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 function simpleInterest() {
     let principal = document.getElementById("principal").value;
     let rate = document.getElementById("rate").value;
@@ -12,3 +13,6 @@ function simpleInterest() {
     document.getElementById("answer").innerHTML = "Your answer: " + calculate;
     console.log(calculate);
 }
+=======
+console.log("Hello from node.js")
+>>>>>>> ccba8c1 (React)
